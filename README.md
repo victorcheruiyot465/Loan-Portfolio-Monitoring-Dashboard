@@ -24,3 +24,8 @@ The default run uses synthetic sample data and SQLite so the demonstration runs 
 - `tests/` — metric checks
 
 All sample records are synthetic. Confirm accounting definitions, write-off treatment, restructures and reporting cut-offs with the institution before operational use.
+
+
+## Interactive dashboard
+
+Start the local dashboard with `streamlit run app.py` after installing `requirements.txt`. The dashboard uses the existing project workflow and clearly labels sample data and model limitations.
